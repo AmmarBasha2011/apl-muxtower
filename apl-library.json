@@ -1,0 +1,20 @@
+{
+  "name": "muxtower",
+  "package": "muxtower",
+  "version": "1.0.0",
+  "title": "مكتبة muxtower — مكتبة muxtower للغة APL للغة APL",
+  "description": "مكتبة muxtower للغة APL. كلمات عربية للغة APL تلف حزمة muxtower.",
+  "entry": "muxtower_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "muxtower"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "muxtower"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-muxtower"
+}
