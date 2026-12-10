@@ -3,7 +3,7 @@
  "package": "muxtower",
  "version": "1.0.0",
  "title": "مكتبة muxtower للغة APL",
- "description": "مكتبة muxtower للغة APL. كلمات عربية للغة APL تلف حزمة muxtower.",
+ "description": "التحكم في وكلاء البرمجة على أجهزة بعيدة بأسماء عربية: جلسات tmux وأرشفتها.",
  "entry": "muxtower_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
